@@ -14,6 +14,14 @@
       },
       "oauth_client": [
         {
+          "client_id": "689188534824-3aauh0lvdk9bvc9iea3e7hnp49b7r14l.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.urnotit213.MyWishList",
+            "certificate_hash": "777c254502fb142ce69cb1ae216a604415e475de"
+          }
+        },
+        {
           "client_id": "689188534824-rm4qdjk9cm7fsknlg1395r9ndfhciut8.apps.googleusercontent.com",
           "client_type": 3
         }
@@ -29,6 +37,13 @@
             {
               "client_id": "689188534824-rm4qdjk9cm7fsknlg1395r9ndfhciut8.apps.googleusercontent.com",
               "client_type": 3
+            },
+            {
+              "client_id": "689188534824-6v2cu04ejmt54g3vnfjnq1u9lg2pjjnj.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.urnotit213.MyWishList"
+              }
             }
           ]
         }
