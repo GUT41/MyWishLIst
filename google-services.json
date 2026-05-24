@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "689188534824",
+    "project_id": "mywishlist-392cc",
+    "storage_bucket": "mywishlist-392cc.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:689188534824:android:a08edd845c9c9486d2531d",
+        "android_client_info": {
+          "package_name": "com.urnotit213.MyWishList"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "689188534824-rm4qdjk9cm7fsknlg1395r9ndfhciut8.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBRvK92kxmOnXqukbuAnmGF8_Igp3aVIOM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "689188534824-rm4qdjk9cm7fsknlg1395r9ndfhciut8.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
